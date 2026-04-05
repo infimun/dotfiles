@@ -1,0 +1,9 @@
+[user]
+    name = infimun
+    email = m.marino@correo.unimet.edu.ve
+
+[init]
+    defaultBranch = main
+
+[core]
+    excludesFile = ~/.config/git/ignore
